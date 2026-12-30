@@ -1,0 +1,2735 @@
+[
+  {
+    "id": "chiranjeevi",
+    "name": "Chiranjeevi",
+    "title": "Megastar",
+    "category": "Hero",
+    "initials": "MC",
+    "accent": "#F5C542",
+    "gradient": [
+      "#451a03",
+      "#92400e",
+      "#1c1917"
+    ],
+    "imageUrl": "",
+    "dialogue": "Nenu trend follow avvanu, trend set chestha!",
+    "films": [
+      "Indra",
+      "Tagore",
+      "Khaidi No. 150",
+      "Bholaa Shankar"
+    ],
+    "stats": {
+      "mass": 98,
+      "acting": 95,
+      "aura": 99,
+      "meme": 84,
+      "legacy": 100
+    },
+    "industry": "Tollywood",
+    "wiki": "Chiranjeevi"
+  },
+  {
+    "id": "prabhas",
+    "name": "Prabhas",
+    "title": "Rebel Star",
+    "category": "Hero",
+    "initials": "PB",
+    "accent": "#E11D48",
+    "gradient": [
+      "#4c0519",
+      "#881337",
+      "#18181b"
+    ],
+    "imageUrl": "",
+    "dialogue": "Darling... Kalki & Baahubali range vere!",
+    "films": [
+      "Baahubali",
+      "Kalki 2898 AD",
+      "Mirchi",
+      "Darling",
+      "Salaar",
+      "Saaho"
+    ],
+    "stats": {
+      "mass": 99,
+      "acting": 88,
+      "aura": 98,
+      "meme": 89,
+      "legacy": 96
+    },
+    "industry": "Tollywood",
+    "wiki": "Prabhas"
+  },
+  {
+    "id": "mahesh_babu",
+    "name": "Mahesh Babu",
+    "title": "Superstar",
+    "category": "Hero",
+    "initials": "MB",
+    "accent": "#38BDF8",
+    "gradient": [
+      "#082f49",
+      "#0369a1",
+      "#0f172a"
+    ],
+    "imageUrl": "",
+    "dialogue": "Okka saari commit aithe naa maata nene vinanu!",
+    "films": [
+      "Athadu",
+      "Pokiri",
+      "Khaleja",
+      "Dookudu",
+      "Seethamma Vakitlo Sirimalle Chettu",
+      "Srimanthudu",
+      "Businessman",
+      "Guntur Kaaram",
+      "Nani",
+      "Okkadu",
+      "Sarkaru Vaari Paata"
+    ],
+    "stats": {
+      "mass": 95,
+      "acting": 92,
+      "aura": 99,
+      "meme": 94,
+      "legacy": 97
+    },
+    "industry": "Tollywood",
+    "wiki": "Mahesh_Babu"
+  },
+  {
+    "id": "allu_arjun",
+    "name": "Allu Arjun",
+    "title": "Icon Star",
+    "category": "Hero",
+    "initials": "AA",
+    "accent": "#FB923C",
+    "gradient": [
+      "#431407",
+      "#c2410c",
+      "#18181b"
+    ],
+    "imageUrl": "",
+    "dialogue": "Pushpa ante flower anukuntiva... FIRE!",
+    "films": [
+      "Pushpa",
+      "Ala Vaikunthapurramuloo",
+      "Race Gurram",
+      "Julayi",
+      "Sarrainodu",
+      "Arya",
+      "Rudhramadevi"
+    ],
+    "stats": {
+      "mass": 99,
+      "acting": 94,
+      "aura": 97,
+      "meme": 92,
+      "legacy": 94
+    },
+    "industry": "Tollywood",
+    "wiki": "Allu_Arjun"
+  },
+  {
+    "id": "jr_ntr",
+    "name": "Jr. NTR",
+    "title": "Man of Masses",
+    "category": "Hero",
+    "initials": "NTR",
+    "accent": "#FACC15",
+    "gradient": [
+      "#422006",
+      "#a16207",
+      "#171717"
+    ],
+    "imageUrl": "",
+    "dialogue": "Nenu mundhe cheppa... deeni venaka oka pedda katha undi!",
+    "films": [
+      "RRR",
+      "Aravinda Sametha",
+      "Devara",
+      "Janatha Garage",
+      "Temper",
+      "Adhurs",
+      "Baadshah"
+    ],
+    "stats": {
+      "mass": 97,
+      "acting": 98,
+      "aura": 96,
+      "meme": 88,
+      "legacy": 95
+    },
+    "industry": "Tollywood",
+    "wiki": "N._T._Rama_Rao_Jr."
+  },
+  {
+    "id": "ram_charan",
+    "name": "Ram Charan",
+    "title": "Global Star",
+    "category": "Hero",
+    "initials": "RC",
+    "accent": "#F43F5E",
+    "gradient": [
+      "#4c0519",
+      "#be123c",
+      "#18181b"
+    ],
+    "imageUrl": "",
+    "dialogue": "Load. Aim. Shoot!",
+    "films": [
+      "RRR",
+      "Rangasthalam",
+      "Magadheera"
+    ],
+    "stats": {
+      "mass": 96,
+      "acting": 95,
+      "aura": 97,
+      "meme": 82,
+      "legacy": 93
+    },
+    "industry": "Tollywood",
+    "wiki": "Ram_Charan"
+  },
+  {
+    "id": "pawan_kalyan",
+    "name": "Pawan Kalyan",
+    "title": "Power Star",
+    "category": "Hero",
+    "initials": "PK",
+    "accent": "#EF4444",
+    "gradient": [
+      "#450a0a",
+      "#b91c1c",
+      "#111827"
+    ],
+    "imageUrl": "",
+    "dialogue": "Naaku konchem tikkundi, kaani daaniko lekkundi!",
+    "films": [
+      "Gabbar Singh",
+      "Jalsa",
+      "Khushi",
+      "Attarintiki Daredi",
+      "Komaram Puli"
+    ],
+    "stats": {
+      "mass": 98,
+      "acting": 88,
+      "aura": 99,
+      "meme": 91,
+      "legacy": 96
+    },
+    "industry": "Tollywood",
+    "wiki": "Pawan_Kalyan"
+  },
+  {
+    "id": "nani",
+    "name": "Nani",
+    "title": "Natural Star",
+    "category": "Hero",
+    "initials": "NN",
+    "accent": "#2DD4BF",
+    "gradient": [
+      "#042f2e",
+      "#0f766e",
+      "#0f172a"
+    ],
+    "imageUrl": "",
+    "dialogue": "Ee cinema lo hero nene, villain kuda nene!",
+    "films": [
+      "Eega",
+      "Shyam Singha Roy",
+      "MCA (Middle Class Abbayi)",
+      "Hi Nanna",
+      "Dasara",
+      "Nenu Local"
+    ],
+    "stats": {
+      "mass": 85,
+      "acting": 96,
+      "aura": 89,
+      "meme": 87,
+      "legacy": 89
+    },
+    "industry": "Tollywood",
+    "wiki": "Nani_(actor)"
+  },
+  {
+    "id": "balakrishna",
+    "name": "Nandamuri Balakrishna",
+    "title": "Nata Simham",
+    "category": "Hero",
+    "initials": "NBK",
+    "accent": "#F59E0B",
+    "gradient": [
+      "#451a03",
+      "#b45309",
+      "#18181b"
+    ],
+    "imageUrl": "",
+    "dialogue": "Flute jinka mundu oodu, simham mundu kaadu!",
+    "films": [
+      "Akhanda",
+      "Legend",
+      "Bhagavanth Kesari"
+    ],
+    "stats": {
+      "mass": 96,
+      "acting": 87,
+      "aura": 94,
+      "meme": 98,
+      "legacy": 98
+    },
+    "industry": "Tollywood",
+    "wiki": "Nandamuri_Balakrishna"
+  },
+  {
+    "id": "nagarjuna",
+    "name": "Nagarjuna",
+    "title": "King",
+    "category": "Hero",
+    "initials": "NAG",
+    "accent": "#A78BFA",
+    "gradient": [
+      "#2e1065",
+      "#6d28d9",
+      "#18181b"
+    ],
+    "imageUrl": "",
+    "dialogue": "Manmadhudu forever—age is just a number!",
+    "films": [
+      "Manmadhudu",
+      "Shiva",
+      "King",
+      "Soggade Chinni Nayana",
+      "Geethanjali",
+      "Annamayya",
+      "Brahmāstra"
+    ],
+    "stats": {
+      "mass": 89,
+      "acting": 91,
+      "aura": 95,
+      "meme": 86,
+      "legacy": 98
+    },
+    "industry": "Tollywood",
+    "wiki": "Nagarjuna_(actor)"
+  },
+  {
+    "id": "venkatesh",
+    "name": "Venkatesh",
+    "title": "Victory Venkatesh",
+    "category": "Hero",
+    "initials": "VV",
+    "accent": "#34D399",
+    "gradient": [
+      "#064e3b",
+      "#047857",
+      "#111827"
+    ],
+    "imageUrl": "",
+    "dialogue": "Arey Nuvvu Naaku Nachav ra!",
+    "films": [
+      "Seethamma Vakitlo Sirimalle Chettu",
+      "Nuvvu Naaku Nachav",
+      "Malliswari",
+      "F2: Fun and Frustration"
+    ],
+    "stats": {
+      "mass": 88,
+      "acting": 95,
+      "aura": 91,
+      "meme": 97,
+      "legacy": 97
+    },
+    "industry": "Tollywood",
+    "wiki": "Venkatesh_(actor)"
+  },
+  {
+    "id": "vijay_deverakonda",
+    "name": "Vijay Deverakonda",
+    "title": "Rowdy Star",
+    "category": "Hero",
+    "initials": "VD",
+    "accent": "#FB7185",
+    "gradient": [
+      "#4c0519",
+      "#9f1239",
+      "#0f172a"
+    ],
+    "imageUrl": "",
+    "dialogue": "What the F... rowdy boys & girls!",
+    "films": [
+      "Kalki 2898 AD",
+      "Mahanati",
+      "Geetha Govindam",
+      "Arjun Reddy",
+      "Pelli Choopulu",
+      "Dear Comrade"
+    ],
+    "stats": {
+      "mass": 86,
+      "acting": 89,
+      "aura": 92,
+      "meme": 90,
+      "legacy": 82
+    },
+    "industry": "Tollywood",
+    "wiki": "Vijay_Deverakonda"
+  },
+  {
+    "id": "anushka_shetty",
+    "name": "Anushka Shetty",
+    "title": "Lady Superstar",
+    "category": "Heroine",
+    "initials": "AS",
+    "accent": "#F59E0B",
+    "gradient": [
+      "#451a03",
+      "#9a3412",
+      "#18181b"
+    ],
+    "imageUrl": "",
+    "dialogue": "Vadhalaa... Bommaali ninnu vadhalaa!",
+    "films": [
+      "Baahubali",
+      "Khaleja",
+      "Mirchi",
+      "Arundhati",
+      "Rudhramadevi"
+    ],
+    "stats": {
+      "mass": 93,
+      "acting": 96,
+      "aura": 98,
+      "meme": 85,
+      "legacy": 96
+    },
+    "industry": "Tollywood",
+    "wiki": "Anushka_Shetty"
+  },
+  {
+    "id": "samantha",
+    "name": "Samantha Ruth Prabhu",
+    "title": "Queen Sam",
+    "category": "Heroine",
+    "initials": "SR",
+    "accent": "#EC4899",
+    "gradient": [
+      "#500724",
+      "#be185d",
+      "#18181b"
+    ],
+    "imageUrl": "",
+    "dialogue": "Jessie... Ye Maaya Chesave!",
+    "films": [
+      "Dookudu",
+      "Seethamma Vakitlo Sirimalle Chettu",
+      "Rangasthalam",
+      "Eega",
+      "Mahanati",
+      "Attarintiki Daredi",
+      "Janatha Garage",
+      "Ye Maaya Chesave"
+    ],
+    "stats": {
+      "mass": 91,
+      "acting": 93,
+      "aura": 94,
+      "meme": 84,
+      "legacy": 92
+    },
+    "industry": "Tollywood",
+    "wiki": "Samantha_Ruth_Prabhu"
+  },
+  {
+    "id": "rashmika",
+    "name": "Rashmika Mandanna",
+    "title": "National Crush",
+    "category": "Heroine",
+    "initials": "RM",
+    "accent": "#F472B6",
+    "gradient": [
+      "#4a044e",
+      "#a21caf",
+      "#18181b"
+    ],
+    "imageUrl": "",
+    "dialogue": "Saami Saami... Srivalli style!",
+    "films": [
+      "Pushpa",
+      "Geetha Govindam",
+      "Animal",
+      "Sita Ramam",
+      "Bheeshma",
+      "Chalo",
+      "Dear Comrade"
+    ],
+    "stats": {
+      "mass": 92,
+      "acting": 86,
+      "aura": 91,
+      "meme": 89,
+      "legacy": 84
+    },
+    "industry": "Tollywood",
+    "wiki": "Rashmika_Mandanna"
+  },
+  {
+    "id": "sai_pallavi",
+    "name": "Sai Pallavi",
+    "title": "Natural Performer",
+    "category": "Heroine",
+    "initials": "SP",
+    "accent": "#34D399",
+    "gradient": [
+      "#064e3b",
+      "#059669",
+      "#0f172a"
+    ],
+    "imageUrl": "",
+    "dialogue": "Bhanumathi okkate piece... Hybrid Pilla!",
+    "films": [
+      "Fidaa",
+      "Shyam Singha Roy",
+      "MCA (Middle Class Abbayi)"
+    ],
+    "stats": {
+      "mass": 87,
+      "acting": 97,
+      "aura": 94,
+      "meme": 83,
+      "legacy": 88
+    },
+    "industry": "Tollywood",
+    "wiki": "Sai_Pallavi"
+  },
+  {
+    "id": "pooja_hegde",
+    "name": "Pooja Hegde",
+    "title": "Butta Bomma",
+    "category": "Heroine",
+    "initials": "PH",
+    "accent": "#FBBF24",
+    "gradient": [
+      "#422006",
+      "#b45309",
+      "#18181b"
+    ],
+    "imageUrl": "",
+    "dialogue": "Butta Bomma... instant chartbuster energy!",
+    "films": [
+      "Ala Vaikunthapurramuloo",
+      "Rangasthalam",
+      "Aravinda Sametha",
+      "Most Eligible Bachelor"
+    ],
+    "stats": {
+      "mass": 86,
+      "acting": 81,
+      "aura": 92,
+      "meme": 82,
+      "legacy": 83
+    },
+    "industry": "Tollywood",
+    "wiki": "Pooja_Hegde"
+  },
+  {
+    "id": "kajal_aggarwal",
+    "name": "Kajal Aggarwal",
+    "title": "Chandamama",
+    "category": "Heroine",
+    "initials": "KA",
+    "accent": "#C084FC",
+    "gradient": [
+      "#3b0764",
+      "#7e22ce",
+      "#18181b"
+    ],
+    "imageUrl": "",
+    "dialogue": "Magadheera to Darling—pure 2010s TFI nostalgia!",
+    "films": [
+      "Magadheera",
+      "Khaidi No. 150",
+      "Bhagavanth Kesari",
+      "Janatha Garage",
+      "Temper",
+      "Baadshah",
+      "Businessman",
+      "Darling",
+      "Singham"
+    ],
+    "stats": {
+      "mass": 88,
+      "acting": 85,
+      "aura": 92,
+      "meme": 86,
+      "legacy": 93
+    },
+    "industry": "Tollywood",
+    "wiki": "Kajal_Aggarwal"
+  },
+  {
+    "id": "tamannaah",
+    "name": "Tamannaah Bhatia",
+    "title": "Milky Beauty",
+    "category": "Heroine",
+    "initials": "TB",
+    "accent": "#60A5FA",
+    "gradient": [
+      "#172554",
+      "#1d4ed8",
+      "#18181b"
+    ],
+    "imageUrl": "",
+    "dialogue": "Avantika in Baahubali, Mahalakshmi in 100% Love!",
+    "films": [
+      "Baahubali",
+      "Happy Days",
+      "100% Love",
+      "Bholaa Shankar",
+      "F2: Fun and Frustration",
+      "Stree 2"
+    ],
+    "stats": {
+      "mass": 88,
+      "acting": 86,
+      "aura": 93,
+      "meme": 84,
+      "legacy": 92
+    },
+    "industry": "Tollywood",
+    "wiki": "Tamannaah_Bhatia"
+  },
+  {
+    "id": "sreeleela",
+    "name": "Sreeleela",
+    "title": "Dancing Sensation",
+    "category": "Heroine",
+    "initials": "SL",
+    "accent": "#FB7185",
+    "gradient": [
+      "#4c0519",
+      "#e11d48",
+      "#18181b"
+    ],
+    "imageUrl": "",
+    "dialogue": "Kurchi Madathapetti—dance floor on fire!",
+    "films": [
+      "Bhagavanth Kesari",
+      "Guntur Kaaram",
+      "Dhamaka"
+    ],
+    "stats": {
+      "mass": 89,
+      "acting": 80,
+      "aura": 90,
+      "meme": 87,
+      "legacy": 76
+    },
+    "industry": "Tollywood",
+    "wiki": "Sreeleela"
+  },
+  {
+    "id": "keerthy_suresh",
+    "name": "Keerthy Suresh",
+    "title": "Mahanati",
+    "category": "Heroine",
+    "initials": "KS",
+    "accent": "#F5C542",
+    "gradient": [
+      "#451a03",
+      "#a16207",
+      "#111827"
+    ],
+    "imageUrl": "",
+    "dialogue": "National Award glory—immortalized Savitri garu!",
+    "films": [
+      "Mahanati",
+      "Dasara",
+      "Nenu Sailaja",
+      "Sarkaru Vaari Paata",
+      "Bholaa Shankar",
+      "Nenu Local"
+    ],
+    "stats": {
+      "mass": 85,
+      "acting": 97,
+      "aura": 91,
+      "meme": 83,
+      "legacy": 90
+    },
+    "industry": "Tollywood",
+    "wiki": "Keerthy_Suresh"
+  },
+  {
+    "id": "mrunal_thakur",
+    "name": "Mrunal Thakur",
+    "title": "Sita Mahalakshmi",
+    "category": "Heroine",
+    "initials": "MT",
+    "accent": "#F9A8D4",
+    "gradient": [
+      "#500724",
+      "#9d174d",
+      "#18181b"
+    ],
+    "imageUrl": "",
+    "dialogue": "Sita Ramam—timeless grace in every frame!",
+    "films": [
+      "Kalki 2898 AD",
+      "Hi Nanna",
+      "Sita Ramam"
+    ],
+    "stats": {
+      "mass": 84,
+      "acting": 93,
+      "aura": 93,
+      "meme": 80,
+      "legacy": 83
+    },
+    "industry": "Tollywood",
+    "wiki": "Mrunal_Thakur"
+  },
+  {
+    "id": "prakash_raj",
+    "name": "Prakash Raj",
+    "title": "Versatile Titan",
+    "category": "Character",
+    "initials": "PR",
+    "accent": "#F59E0B",
+    "gradient": [
+      "#451a03",
+      "#78350f",
+      "#09090b"
+    ],
+    "imageUrl": "",
+    "dialogue": "Cheppandi... Relangi Mavayya smile or Obul Reddy rage!",
+    "films": [
+      "Athadu",
+      "Pokiri",
+      "Khaleja",
+      "Dookudu",
+      "Seethamma Vakitlo Sirimalle Chettu",
+      "Rangasthalam",
+      "Mahanati",
+      "Jalsa",
+      "Indra",
+      "Tagore",
+      "Race Gurram",
+      "Nuvvu Naaku Nachav",
+      "Devara",
+      "Temper",
+      "Businessman",
+      "Guntur Kaaram",
+      "Rudhramadevi",
+      "Sita Ramam",
+      "Dasara",
+      "Idiot",
+      "Bommarillu",
+      "Okkadu",
+      "F2: Fun and Frustration",
+      "Singham",
+      "Wanted",
+      "Golmaal Again"
+    ],
+    "stats": {
+      "mass": 88,
+      "acting": 99,
+      "aura": 96,
+      "meme": 93,
+      "legacy": 99
+    },
+    "industry": "Tollywood",
+    "wiki": "Prakash_Raj"
+  },
+  {
+    "id": "kota_srinivasa_rao",
+    "name": "Kota Srinivasa Rao",
+    "title": "Dialogue Legend",
+    "category": "Character",
+    "initials": "KSR",
+    "accent": "#EF4444",
+    "gradient": [
+      "#450a0a",
+      "#7f1d1d",
+      "#18181b"
+    ],
+    "imageUrl": "",
+    "dialogue": "Aha Naa Pellanta to Athadu—unmatched pitch & timing!",
+    "films": [
+      "Athadu",
+      "Dookudu",
+      "Seethamma Vakitlo Sirimalle Chettu",
+      "Gabbar Singh",
+      "Attarintiki Daredi",
+      "Tagore",
+      "Julayi",
+      "Malliswari",
+      "Shiva",
+      "Idiot",
+      "Bommarillu",
+      "Aha Naa Pellanta"
+    ],
+    "stats": {
+      "mass": 84,
+      "acting": 99,
+      "aura": 94,
+      "meme": 96,
+      "legacy": 100
+    },
+    "industry": "Tollywood",
+    "wiki": "Kota_Srinivasa_Rao"
+  },
+  {
+    "id": "rao_ramesh",
+    "name": "Rao Ramesh",
+    "title": "Scene Stealer",
+    "category": "Character",
+    "initials": "RR",
+    "accent": "#38BDF8",
+    "gradient": [
+      "#082f49",
+      "#0c4a6e",
+      "#18181b"
+    ],
+    "imageUrl": "",
+    "dialogue": "Manushulatho undali... dialogue delivery lo peak sarcasm!",
+    "films": [
+      "Pushpa",
+      "Khaleja",
+      "Seethamma Vakitlo Sirimalle Chettu",
+      "Rangasthalam",
+      "Magadheera",
+      "Aravinda Sametha",
+      "Gabbar Singh",
+      "Attarintiki Daredi",
+      "Julayi",
+      "Legend",
+      "Guntur Kaaram",
+      "Dhamaka",
+      "Chalo",
+      "Maryada Ramanna",
+      "Nenu Local"
+    ],
+    "stats": {
+      "mass": 82,
+      "acting": 96,
+      "aura": 92,
+      "meme": 95,
+      "legacy": 91
+    },
+    "industry": "Tollywood",
+    "wiki": "Rao_Ramesh"
+  },
+  {
+    "id": "rajendra_prasad",
+    "name": "Rajendra Prasad",
+    "title": "Nata Kireeti",
+    "category": "Character",
+    "initials": "RP",
+    "accent": "#22C55E",
+    "gradient": [
+      "#052e16",
+      "#166534",
+      "#18181b"
+    ],
+    "imageUrl": "",
+    "dialogue": "Comedy king turned emotional powerhouse!",
+    "films": [
+      "Ala Vaikunthapurramuloo",
+      "Kalki 2898 AD",
+      "Mahanati",
+      "Julayi",
+      "Srimanthudu",
+      "Fidaa",
+      "Aha Naa Pellanta",
+      "Rangabali",
+      "Nenu Sailaja",
+      "F2: Fun and Frustration"
+    ],
+    "stats": {
+      "mass": 83,
+      "acting": 97,
+      "aura": 90,
+      "meme": 94,
+      "legacy": 98
+    },
+    "industry": "Tollywood",
+    "wiki": "Rajendra_Prasad_(actor)"
+  },
+  {
+    "id": "murali_sharma",
+    "name": "Murali Sharma",
+    "title": "Valmiki Icon",
+    "category": "Character",
+    "initials": "MS",
+    "accent": "#A78BFA",
+    "gradient": [
+      "#2e1065",
+      "#5b21b6",
+      "#18181b"
+    ],
+    "imageUrl": "",
+    "dialogue": "Bantu... Valmiki steals the show in every scene!",
+    "films": [
+      "Ala Vaikunthapurramuloo",
+      "Devara",
+      "Guntur Kaaram",
+      "Shyam Singha Roy",
+      "Sita Ramam",
+      "Jathi Ratnalu",
+      "Rangabali",
+      "Bholaa Shankar",
+      "Most Eligible Bachelor",
+      "Saaho",
+      "Golmaal Again",
+      "Dhamaal"
+    ],
+    "stats": {
+      "mass": 80,
+      "acting": 93,
+      "aura": 89,
+      "meme": 91,
+      "legacy": 88
+    },
+    "industry": "Tollywood",
+    "wiki": "Murali_Sharma"
+  },
+  {
+    "id": "jagapathi_babu",
+    "name": "Jagapathi Babu",
+    "title": "Jaggu Bhai",
+    "category": "Character",
+    "initials": "JB",
+    "accent": "#F43F5E",
+    "gradient": [
+      "#4c0519",
+      "#9f1239",
+      "#18181b"
+    ],
+    "imageUrl": "",
+    "dialogue": "From family hero to the sharpest villain in TFI!",
+    "films": [
+      "Pushpa",
+      "Rangasthalam",
+      "Aravinda Sametha",
+      "Akhanda",
+      "Legend",
+      "Srimanthudu",
+      "Guntur Kaaram",
+      "Salaar"
+    ],
+    "stats": {
+      "mass": 87,
+      "acting": 94,
+      "aura": 95,
+      "meme": 85,
+      "legacy": 95
+    },
+    "industry": "Tollywood",
+    "wiki": "Jagapathi_Babu"
+  },
+  {
+    "id": "tanikella_bharani",
+    "name": "Tanikella Bharani",
+    "title": "Kala Tapasvi",
+    "category": "Character",
+    "initials": "TB",
+    "accent": "#FACC15",
+    "gradient": [
+      "#422006",
+      "#854d0e",
+      "#18181b"
+    ],
+    "imageUrl": "",
+    "dialogue": "Writer, actor, soul of Telugu cinema!",
+    "films": [
+      "Baahubali",
+      "Athadu",
+      "Khaleja",
+      "Dookudu",
+      "Seethamma Vakitlo Sirimalle Chettu",
+      "Mahanati",
+      "Gabbar Singh",
+      "Jalsa",
+      "Indra",
+      "Race Gurram",
+      "Julayi",
+      "Nuvvu Naaku Nachav",
+      "Malliswari",
+      "Manmadhudu",
+      "Shiva",
+      "Temper",
+      "Adhurs",
+      "Baadshah",
+      "Dhamaka",
+      "Jathi Ratnalu",
+      "Bommarillu",
+      "Annamayya",
+      "Sarkaru Vaari Paata"
+    ],
+    "stats": {
+      "mass": 79,
+      "acting": 97,
+      "aura": 91,
+      "meme": 92,
+      "legacy": 98
+    },
+    "industry": "Tollywood",
+    "wiki": "Tanikella_Bharani"
+  },
+  {
+    "id": "nasser",
+    "name": "Nasser",
+    "title": "Bijjaladeva",
+    "category": "Character",
+    "initials": "NS",
+    "accent": "#94A3B8",
+    "gradient": [
+      "#0f172a",
+      "#334155",
+      "#09090b"
+    ],
+    "imageUrl": "",
+    "dialogue": "Simhasanam naadhi... commanding presence in any era!",
+    "films": [
+      "Baahubali",
+      "Athadu",
+      "Pokiri",
+      "Dookudu",
+      "Khushi",
+      "Khaidi No. 150",
+      "Mirchi",
+      "Adhurs",
+      "Baadshah",
+      "Komaram Puli",
+      "Nani",
+      "Soggade Chinni Nayana"
+    ],
+    "stats": {
+      "mass": 82,
+      "acting": 97,
+      "aura": 93,
+      "meme": 84,
+      "legacy": 97
+    },
+    "industry": "Tollywood",
+    "wiki": "Nassar_(actor)"
+  },
+  {
+    "id": "brahmanandam",
+    "name": "Brahmanandam",
+    "title": "Hasya Brahma",
+    "category": "Comedian",
+    "initials": "BR",
+    "accent": "#F5C542",
+    "gradient": [
+      "#451a03",
+      "#ca8a04",
+      "#18181b"
+    ],
+    "imageUrl": "",
+    "dialogue": "Kill Bill Pandey... Frustration! Frustration!",
+    "films": [
+      "Athadu",
+      "Pokiri",
+      "Khaleja",
+      "Dookudu",
+      "Magadheera",
+      "Kalki 2898 AD",
+      "Gabbar Singh",
+      "Jalsa",
+      "Attarintiki Daredi",
+      "Indra",
+      "Khaidi No. 150",
+      "Race Gurram",
+      "Julayi",
+      "Sarrainodu",
+      "Nuvvu Naaku Nachav",
+      "Malliswari",
+      "Manmadhudu",
+      "King",
+      "Legend",
+      "Mirchi",
+      "Adhurs",
+      "Baadshah",
+      "Businessman",
+      "Rudhramadevi",
+      "Jathi Ratnalu",
+      "Soggade Chinni Nayana",
+      "Bommarillu",
+      "Aha Naa Pellanta",
+      "Annamayya"
+    ],
+    "stats": {
+      "mass": 95,
+      "acting": 98,
+      "aura": 97,
+      "meme": 100,
+      "legacy": 100
+    },
+    "industry": "Tollywood",
+    "wiki": "Brahmanandam"
+  },
+  {
+    "id": "ali",
+    "name": "Ali",
+    "title": "Comedy Star",
+    "category": "Comedian",
+    "initials": "AL",
+    "accent": "#38BDF8",
+    "gradient": [
+      "#082f49",
+      "#0284c7",
+      "#18181b"
+    ],
+    "imageUrl": "",
+    "dialogue": "Puri Jagannadh cinema lo Ali track mandatory!",
+    "films": [
+      "Pokiri",
+      "Khaleja",
+      "Gabbar Singh",
+      "Jalsa",
+      "Khushi",
+      "Attarintiki Daredi",
+      "Khaidi No. 150",
+      "Race Gurram",
+      "Srimanthudu",
+      "Temper",
+      "Komaram Puli",
+      "Idiot"
+    ],
+    "stats": {
+      "mass": 84,
+      "acting": 90,
+      "aura": 88,
+      "meme": 96,
+      "legacy": 96
+    },
+    "industry": "Tollywood",
+    "wiki": "Ali_(actor)"
+  },
+  {
+    "id": "sunil",
+    "name": "Sunil",
+    "title": "Mighty Comedian",
+    "category": "Comedian",
+    "initials": "SN",
+    "accent": "#FB923C",
+    "gradient": [
+      "#431407",
+      "#c2410c",
+      "#18181b"
+    ],
+    "imageUrl": "",
+    "dialogue": "Nuvvu Naaku Nachav to Pushpa Mangalam Srinu!",
+    "films": [
+      "Pushpa",
+      "Ala Vaikunthapurramuloo",
+      "Athadu",
+      "Khaleja",
+      "Magadheera",
+      "Aravinda Sametha",
+      "Jalsa",
+      "Tagore",
+      "Arya",
+      "Nuvvu Naaku Nachav",
+      "Malliswari",
+      "Manmadhudu",
+      "King",
+      "Maryada Ramanna",
+      "Bommarillu"
+    ],
+    "stats": {
+      "mass": 86,
+      "acting": 93,
+      "aura": 89,
+      "meme": 98,
+      "legacy": 93
+    },
+    "industry": "Tollywood",
+    "wiki": "Sunil_(actor)"
+  },
+  {
+    "id": "vennela_kishore",
+    "name": "Vennela Kishore",
+    "title": "Deadpan King",
+    "category": "Comedian",
+    "initials": "VK",
+    "accent": "#2DD4BF",
+    "gradient": [
+      "#042f2e",
+      "#0d9488",
+      "#18181b"
+    ],
+    "imageUrl": "",
+    "dialogue": "Shastri... silent expression, nuclear comedy!",
+    "films": [
+      "Ala Vaikunthapurramuloo",
+      "Dookudu",
+      "King",
+      "Srimanthudu",
+      "Janatha Garage",
+      "Temper",
+      "Baadshah",
+      "Guntur Kaaram",
+      "Geetha Govindam",
+      "MCA (Middle Class Abbayi)",
+      "Sita Ramam",
+      "Jathi Ratnalu",
+      "Bheeshma",
+      "Mathu Vadalara",
+      "Chalo",
+      "Soggade Chinni Nayana",
+      "Sarkaru Vaari Paata",
+      "Bholaa Shankar",
+      "F2: Fun and Frustration",
+      "Most Eligible Bachelor",
+      "Nenu Local"
+    ],
+    "stats": {
+      "mass": 82,
+      "acting": 93,
+      "aura": 88,
+      "meme": 97,
+      "legacy": 89
+    },
+    "industry": "Tollywood",
+    "wiki": "Vennela_Kishore"
+  },
+  {
+    "id": "priyadarshi",
+    "name": "Priyadarshi",
+    "title": "Kaushik Legend",
+    "category": "Comedian",
+    "initials": "PD",
+    "accent": "#A78BFA",
+    "gradient": [
+      "#2e1065",
+      "#7c3aed",
+      "#18181b"
+    ],
+    "imageUrl": "",
+    "dialogue": "Naa chaavu nenu chastha, neekenduku?!",
+    "films": [
+      "Pelli Choopulu",
+      "Hi Nanna",
+      "Jathi Ratnalu",
+      "F2: Fun and Frustration"
+    ],
+    "stats": {
+      "mass": 81,
+      "acting": 94,
+      "aura": 86,
+      "meme": 95,
+      "legacy": 84
+    },
+    "industry": "Tollywood",
+    "wiki": "Priyadarshi_Pulikonda"
+  },
+  {
+    "id": "saptagiri",
+    "name": "Saptagiri",
+    "title": "Mini Brahmanandam",
+    "category": "Comedian",
+    "initials": "SG",
+    "accent": "#F472B6",
+    "gradient": [
+      "#500724",
+      "#be185d",
+      "#18181b"
+    ],
+    "imageUrl": "",
+    "dialogue": "Prema Katha Chitram—horror comedy chaos!",
+    "films": [
+      "Mirchi",
+      "Temper",
+      "Venkatadri Express",
+      "Nenu Local"
+    ],
+    "stats": {
+      "mass": 78,
+      "acting": 86,
+      "aura": 82,
+      "meme": 93,
+      "legacy": 83
+    },
+    "industry": "Tollywood",
+    "wiki": "Saptagiri_(actor)"
+  },
+  {
+    "id": "ms_narayana",
+    "name": "M.S. Narayana",
+    "title": "Padmasri Legend",
+    "category": "Comedian",
+    "initials": "MSN",
+    "accent": "#FBBF24",
+    "gradient": [
+      "#451a03",
+      "#b45309",
+      "#18181b"
+    ],
+    "imageUrl": "",
+    "dialogue": "Fire Star Solomon Raju—every spoof is pure gold!",
+    "films": [
+      "Athadu",
+      "Dookudu",
+      "Attarintiki Daredi",
+      "Indra",
+      "Tagore",
+      "Race Gurram",
+      "Nuvvu Naaku Nachav",
+      "King",
+      "Adhurs",
+      "Baadshah",
+      "Arundhati",
+      "Rudhramadevi",
+      "100% Love",
+      "Darling",
+      "Venkatadri Express",
+      "Okkadu"
+    ],
+    "stats": {
+      "mass": 84,
+      "acting": 96,
+      "aura": 91,
+      "meme": 99,
+      "legacy": 98
+    },
+    "industry": "Tollywood",
+    "wiki": "M._S._Narayana"
+  },
+  {
+    "id": "satya",
+    "name": "Satya",
+    "title": "Modern Comedy Ace",
+    "category": "Comedian",
+    "initials": "ST",
+    "accent": "#34D399",
+    "gradient": [
+      "#064e3b",
+      "#059669",
+      "#18181b"
+    ],
+    "imageUrl": "",
+    "dialogue": "Mathu Vadalara—Yesu delivers nonstop laughs!",
+    "films": [
+      "Bheeshma",
+      "Mathu Vadalara",
+      "Chalo",
+      "Rangabali"
+    ],
+    "stats": {
+      "mass": 80,
+      "acting": 92,
+      "aura": 86,
+      "meme": 96,
+      "legacy": 82
+    },
+    "industry": "Tollywood",
+    "wiki": "Satya_(actor)"
+  },
+  {
+    "id": "ss_rajamouli",
+    "name": "S.S. Rajamouli",
+    "title": "Jakkanna",
+    "category": "Director",
+    "initials": "SSR",
+    "accent": "#F5C542",
+    "gradient": [
+      "#451a03",
+      "#b45309",
+      "#09090b"
+    ],
+    "imageUrl": "",
+    "dialogue": "Zero flops. Global box-office architect!",
+    "films": [
+      "Baahubali",
+      "RRR",
+      "Magadheera",
+      "Kalki 2898 AD",
+      "Eega",
+      "Maryada Ramanna"
+    ],
+    "stats": {
+      "mass": 100,
+      "acting": 99,
+      "aura": 99,
+      "meme": 86,
+      "legacy": 100
+    },
+    "industry": "Tollywood",
+    "wiki": "S._S._Rajamouli"
+  },
+  {
+    "id": "trivikram",
+    "name": "Trivikram Srinivas",
+    "title": "Guruji",
+    "category": "Director",
+    "initials": "TS",
+    "accent": "#38BDF8",
+    "gradient": [
+      "#082f49",
+      "#0369a1",
+      "#0f172a"
+    ],
+    "imageUrl": "",
+    "dialogue": "Yuddham lo gelavadam ante shatruvuni champadam kaadu...",
+    "films": [
+      "Ala Vaikunthapurramuloo",
+      "Athadu",
+      "Khaleja",
+      "Aravinda Sametha",
+      "Jalsa",
+      "Attarintiki Daredi",
+      "Julayi",
+      "Nuvvu Naaku Nachav",
+      "Malliswari",
+      "Manmadhudu",
+      "Guntur Kaaram"
+    ],
+    "stats": {
+      "mass": 93,
+      "acting": 95,
+      "aura": 94,
+      "meme": 95,
+      "legacy": 96
+    },
+    "industry": "Tollywood",
+    "wiki": "Trivikram_Srinivas"
+  },
+  {
+    "id": "sukumar",
+    "name": "Sukumar",
+    "title": "Intelligent Director",
+    "category": "Director",
+    "initials": "SK",
+    "accent": "#FB923C",
+    "gradient": [
+      "#431407",
+      "#c2410c",
+      "#18181b"
+    ],
+    "imageUrl": "",
+    "dialogue": "Layered screenplays & raw Pushpa universe!",
+    "films": [
+      "Pushpa",
+      "Rangasthalam",
+      "Arya",
+      "100% Love"
+    ],
+    "stats": {
+      "mass": 96,
+      "acting": 98,
+      "aura": 93,
+      "meme": 88,
+      "legacy": 94
+    },
+    "industry": "Tollywood",
+    "wiki": "Sukumar"
+  },
+  {
+    "id": "puri_jagannadh",
+    "name": "Puri Jagannadh",
+    "title": "Dashing Director",
+    "category": "Director",
+    "initials": "PJ",
+    "accent": "#EF4444",
+    "gradient": [
+      "#450a0a",
+      "#b91c1c",
+      "#18181b"
+    ],
+    "imageUrl": "",
+    "dialogue": "Eppudu vacham annadi kaadu... bullet diginda leda!",
+    "films": [
+      "Pokiri",
+      "Temper",
+      "Businessman",
+      "Idiot"
+    ],
+    "stats": {
+      "mass": 94,
+      "acting": 88,
+      "aura": 93,
+      "meme": 94,
+      "legacy": 93
+    },
+    "industry": "Tollywood",
+    "wiki": "Puri_Jagannadh"
+  },
+  {
+    "id": "sandeep_reddy_vanga",
+    "name": "Sandeep Reddy Vanga",
+    "title": "Cult Maverick",
+    "category": "Director",
+    "initials": "SRV",
+    "accent": "#E11D48",
+    "gradient": [
+      "#4c0519",
+      "#9f1239",
+      "#09090b"
+    ],
+    "imageUrl": "",
+    "dialogue": "Unfiltered intensity—Arjun Reddy & Animal storm!",
+    "films": [
+      "Arjun Reddy",
+      "Animal"
+    ],
+    "stats": {
+      "mass": 95,
+      "acting": 93,
+      "aura": 95,
+      "meme": 92,
+      "legacy": 86
+    },
+    "industry": "Tollywood",
+    "wiki": "Sandeep_Reddy_Vanga"
+  },
+  {
+    "id": "boyapati_srinu",
+    "name": "Boyapati Srinu",
+    "title": "Mass Director",
+    "category": "Director",
+    "initials": "BS",
+    "accent": "#F59E0B",
+    "gradient": [
+      "#451a03",
+      "#d97706",
+      "#18181b"
+    ],
+    "imageUrl": "",
+    "dialogue": "Gravity is optional when elevation hits 1000%!",
+    "films": [
+      "Sarrainodu",
+      "Akhanda",
+      "Legend"
+    ],
+    "stats": {
+      "mass": 94,
+      "acting": 81,
+      "aura": 90,
+      "meme": 97,
+      "legacy": 88
+    },
+    "industry": "Tollywood",
+    "wiki": "Boyapati_Srinu"
+  },
+  {
+    "id": "koratala_siva",
+    "name": "Koratala Siva",
+    "title": "Commercial Captain",
+    "category": "Director",
+    "initials": "KSV",
+    "accent": "#2DD4BF",
+    "gradient": [
+      "#042f2e",
+      "#0f766e",
+      "#18181b"
+    ],
+    "imageUrl": "",
+    "dialogue": "Mirchi to Devara—mass with a message!",
+    "films": [
+      "Srimanthudu",
+      "Mirchi",
+      "Devara",
+      "Janatha Garage"
+    ],
+    "stats": {
+      "mass": 92,
+      "acting": 87,
+      "aura": 89,
+      "meme": 85,
+      "legacy": 88
+    },
+    "industry": "Tollywood",
+    "wiki": "Koratala_Siva"
+  },
+  {
+    "id": "nag_ashwin",
+    "name": "Nag Ashwin",
+    "title": "Visionary",
+    "category": "Director",
+    "initials": "NA",
+    "accent": "#818CF8",
+    "gradient": [
+      "#1e1b4b",
+      "#4338ca",
+      "#09090b"
+    ],
+    "imageUrl": "",
+    "dialogue": "From Mahanati's heart to Kalki's sci-fi epic!",
+    "films": [
+      "Kalki 2898 AD",
+      "Mahanati",
+      "Jathi Ratnalu"
+    ],
+    "stats": {
+      "mass": 93,
+      "acting": 95,
+      "aura": 92,
+      "meme": 83,
+      "legacy": 88
+    },
+    "industry": "Tollywood",
+    "wiki": "Nag_Ashwin"
+  },
+  {
+    "id": "mm_keeravani",
+    "name": "M.M. Keeravani",
+    "title": "Oscar Maestro",
+    "category": "Music",
+    "initials": "MMK",
+    "accent": "#F5C542",
+    "gradient": [
+      "#451a03",
+      "#a16207",
+      "#09090b"
+    ],
+    "imageUrl": "",
+    "dialogue": "Naatu Naatu! Academy Award-winning symphonies!",
+    "films": [
+      "Baahubali",
+      "RRR",
+      "Magadheera",
+      "Eega",
+      "Maryada Ramanna",
+      "Annamayya"
+    ],
+    "stats": {
+      "mass": 94,
+      "acting": 99,
+      "aura": 97,
+      "meme": 85,
+      "legacy": 100
+    },
+    "industry": "Tollywood",
+    "wiki": "M._M._Keeravani"
+  },
+  {
+    "id": "dsp",
+    "name": "Devi Sri Prasad (DSP)",
+    "title": "Rockstar DSP",
+    "category": "Music",
+    "initials": "DSP",
+    "accent": "#FB7185",
+    "gradient": [
+      "#4c0519",
+      "#e11d48",
+      "#18181b"
+    ],
+    "imageUrl": "",
+    "dialogue": "Oo Antava to Ringa Ringa—pure chartbuster energy!",
+    "films": [
+      "Pushpa",
+      "Rangasthalam",
+      "Gabbar Singh",
+      "Jalsa",
+      "Attarintiki Daredi",
+      "Khaidi No. 150",
+      "Julayi",
+      "Arya",
+      "Manmadhudu",
+      "King",
+      "Legend",
+      "Srimanthudu",
+      "Mirchi",
+      "Janatha Garage",
+      "Adhurs",
+      "MCA (Middle Class Abbayi)",
+      "100% Love",
+      "Bommarillu",
+      "Nenu Sailaja",
+      "F2: Fun and Frustration",
+      "Nenu Local",
+      "Ready"
+    ],
+    "stats": {
+      "mass": 97,
+      "acting": 93,
+      "aura": 96,
+      "meme": 92,
+      "legacy": 96
+    },
+    "industry": "Tollywood",
+    "wiki": "Devi_Sri_Prasad"
+  },
+  {
+    "id": "thaman_s",
+    "name": "Thaman S",
+    "title": "BGM Monster",
+    "category": "Music",
+    "initials": "TS",
+    "accent": "#38BDF8",
+    "gradient": [
+      "#082f49",
+      "#0284c7",
+      "#18181b"
+    ],
+    "imageUrl": "",
+    "dialogue": "Speakers blast avvalsindhe—Akhanda & AVPL!",
+    "films": [
+      "Ala Vaikunthapurramuloo",
+      "Dookudu",
+      "Aravinda Sametha",
+      "Race Gurram",
+      "Sarrainodu",
+      "Akhanda",
+      "Bhagavanth Kesari",
+      "Baadshah",
+      "Businessman",
+      "Guntur Kaaram",
+      "Sarkaru Vaari Paata"
+    ],
+    "stats": {
+      "mass": 96,
+      "acting": 91,
+      "aura": 94,
+      "meme": 93,
+      "legacy": 91
+    },
+    "industry": "Tollywood",
+    "wiki": "Thaman_S"
+  },
+  {
+    "id": "mani_sharma",
+    "name": "Mani Sharma",
+    "title": "Melody Brahma",
+    "category": "Music",
+    "initials": "MSH",
+    "accent": "#C084FC",
+    "gradient": [
+      "#3b0764",
+      "#7e22ce",
+      "#18181b"
+    ],
+    "imageUrl": "",
+    "dialogue": "Athadu, Pokiri, Indra—the golden BGM era!",
+    "films": [
+      "Athadu",
+      "Pokiri",
+      "Khaleja",
+      "Seethamma Vakitlo Sirimalle Chettu",
+      "Khushi",
+      "Indra",
+      "Tagore",
+      "Temper",
+      "Okkadu"
+    ],
+    "stats": {
+      "mass": 94,
+      "acting": 97,
+      "aura": 95,
+      "meme": 91,
+      "legacy": 98
+    },
+    "industry": "Tollywood",
+    "wiki": "Mani_Sharma"
+  },
+  {
+    "id": "ilaiyaraaja",
+    "name": "Ilaiyaraaja",
+    "title": "Isaignani",
+    "category": "Music",
+    "initials": "IR",
+    "accent": "#FBBF24",
+    "gradient": [
+      "#422006",
+      "#854d0e",
+      "#09090b"
+    ],
+    "imageUrl": "",
+    "dialogue": "Geethanjali & Shiva—timeless musical genius!",
+    "films": [
+      "Shiva",
+      "Rudhramadevi",
+      "Geethanjali"
+    ],
+    "stats": {
+      "mass": 89,
+      "acting": 100,
+      "aura": 98,
+      "meme": 82,
+      "legacy": 100
+    },
+    "industry": "Tollywood",
+    "wiki": "Ilaiyaraaja"
+  },
+  {
+    "id": "ar_rahman",
+    "name": "A.R. Rahman",
+    "title": "Mozart of Madras",
+    "category": "Music",
+    "initials": "ARR",
+    "accent": "#2DD4BF",
+    "gradient": [
+      "#042f2e",
+      "#0f766e",
+      "#09090b"
+    ],
+    "imageUrl": "",
+    "dialogue": "Ye Maaya Chesave & Komaram Puli—ethereal Telugu magic!",
+    "films": [
+      "Ye Maaya Chesave",
+      "Komaram Puli",
+      "Nani",
+      "Lagaan",
+      "Sanju",
+      "Rockstar"
+    ],
+    "stats": {
+      "mass": 92,
+      "acting": 100,
+      "aura": 98,
+      "meme": 81,
+      "legacy": 100
+    },
+    "industry": "Tollywood",
+    "wiki": "A._R._Rahman"
+  },
+  {
+    "id": "mickey_j_meyer",
+    "name": "Mickey J Meyer",
+    "title": "Soulful Melodist",
+    "category": "Music",
+    "initials": "MJM",
+    "accent": "#34D399",
+    "gradient": [
+      "#064e3b",
+      "#047857",
+      "#18181b"
+    ],
+    "imageUrl": "",
+    "dialogue": "Happy Days, SVSC & Mahanati—pure feel-good warmth!",
+    "films": [
+      "Seethamma Vakitlo Sirimalle Chettu",
+      "Mahanati",
+      "Shyam Singha Roy",
+      "Happy Days"
+    ],
+    "stats": {
+      "mass": 82,
+      "acting": 95,
+      "aura": 88,
+      "meme": 84,
+      "legacy": 91
+    },
+    "industry": "Tollywood",
+    "wiki": "Mickey_J._Meyer"
+  },
+  {
+    "id": "shah_rukh_khan",
+    "name": "Shah Rukh Khan",
+    "title": "King Khan",
+    "category": "Hero",
+    "industry": "Bollywood",
+    "wiki": "Shah_Rukh_Khan",
+    "initials": "SRK",
+    "accent": "#FACC15",
+    "gradient": [
+      "#451a03",
+      "#b45309",
+      "#16050A"
+    ],
+    "dialogue": "Picture abhi baaki hai mere dost!",
+    "imageUrl": "",
+    "films": [
+      "Brahmāstra",
+      "Jawan",
+      "Pathaan",
+      "Om Shanti Om",
+      "Chennai Express",
+      "Dilwale",
+      "Kabhi Khushi Kabhie Gham",
+      "Don",
+      "Dunki",
+      "Ae Dil Hai Mushkil",
+      "Bhoothnath",
+      "Kal Ho Naa Ho"
+    ],
+    "stats": {
+      "mass": 90,
+      "acting": 90,
+      "aura": 90,
+      "meme": 88,
+      "legacy": 90
+    }
+  },
+  {
+    "id": "salman_khan",
+    "name": "Salman Khan",
+    "title": "Bhaijaan",
+    "category": "Hero",
+    "industry": "Bollywood",
+    "wiki": "Salman_Khan",
+    "initials": "SK",
+    "accent": "#38BDF8",
+    "gradient": [
+      "#082f49",
+      "#0369a1",
+      "#16050A"
+    ],
+    "dialogue": "Ek baar jo maine commitment kar di...",
+    "imageUrl": "",
+    "films": [
+      "Pathaan",
+      "Bajrangi Bhaijaan",
+      "Tiger Zinda Hai",
+      "Ready",
+      "Wanted"
+    ],
+    "stats": {
+      "mass": 90,
+      "acting": 90,
+      "aura": 90,
+      "meme": 88,
+      "legacy": 90
+    }
+  },
+  {
+    "id": "aamir_khan",
+    "name": "Aamir Khan",
+    "title": "Mr. Perfectionist",
+    "category": "Hero",
+    "industry": "Bollywood",
+    "wiki": "Aamir_Khan",
+    "initials": "AK",
+    "accent": "#34D399",
+    "gradient": [
+      "#064e3b",
+      "#047857",
+      "#16050A"
+    ],
+    "dialogue": "All izz well!",
+    "imageUrl": "",
+    "films": [
+      "3 Idiots",
+      "PK",
+      "Dangal",
+      "Lagaan",
+      "Dil Chahta Hai"
+    ],
+    "stats": {
+      "mass": 90,
+      "acting": 90,
+      "aura": 90,
+      "meme": 88,
+      "legacy": 90
+    }
+  },
+  {
+    "id": "ranbir_kapoor",
+    "name": "Ranbir Kapoor",
+    "title": "Rockstar",
+    "category": "Hero",
+    "industry": "Bollywood",
+    "wiki": "Ranbir_Kapoor",
+    "initials": "RK",
+    "accent": "#FB7185",
+    "gradient": [
+      "#4c0519",
+      "#be123c",
+      "#16050A"
+    ],
+    "dialogue": "Main udna chahta hoon, daudna chahta hoon!",
+    "imageUrl": "",
+    "films": [
+      "Animal",
+      "Brahmāstra",
+      "PK",
+      "Yeh Jawaani Hai Deewani",
+      "Sanju",
+      "Rockstar",
+      "Barfi!",
+      "Ae Dil Hai Mushkil"
+    ],
+    "stats": {
+      "mass": 90,
+      "acting": 90,
+      "aura": 90,
+      "meme": 88,
+      "legacy": 90
+    }
+  },
+  {
+    "id": "hrithik_roshan",
+    "name": "Hrithik Roshan",
+    "title": "Greek God",
+    "category": "Hero",
+    "industry": "Bollywood",
+    "wiki": "Hrithik_Roshan",
+    "initials": "HR",
+    "accent": "#60A5FA",
+    "gradient": [
+      "#172554",
+      "#1d4ed8",
+      "#16050A"
+    ],
+    "dialogue": "Dhoom Machale to War—pure style!",
+    "imageUrl": "",
+    "films": [
+      "Kabhi Khushi Kabhie Gham",
+      "War",
+      "Fighter",
+      "Zindagi Na Milegi Dobara",
+      "Krrish",
+      "Agneepath"
+    ],
+    "stats": {
+      "mass": 90,
+      "acting": 90,
+      "aura": 90,
+      "meme": 88,
+      "legacy": 90
+    }
+  },
+  {
+    "id": "akshay_kumar",
+    "name": "Akshay Kumar",
+    "title": "Khiladi",
+    "category": "Hero",
+    "industry": "Bollywood",
+    "wiki": "Akshay_Kumar",
+    "initials": "AKM",
+    "accent": "#FB923C",
+    "gradient": [
+      "#431407",
+      "#c2410c",
+      "#16050A"
+    ],
+    "dialogue": "25 din mein paisa double!",
+    "imageUrl": "",
+    "films": [
+      "Hera Pheri",
+      "Phir Hera Pheri",
+      "Bhool Bhulaiyaa",
+      "Welcome",
+      "Simmba",
+      "Stree 2",
+      "Sooryavanshi",
+      "De Dana Dan"
+    ],
+    "stats": {
+      "mass": 90,
+      "acting": 90,
+      "aura": 90,
+      "meme": 88,
+      "legacy": 90
+    }
+  },
+  {
+    "id": "ajay_devgn",
+    "name": "Ajay Devgn",
+    "title": "Singham",
+    "category": "Hero",
+    "industry": "Bollywood",
+    "wiki": "Ajay_Devgn",
+    "initials": "AD",
+    "accent": "#EF4444",
+    "gradient": [
+      "#450a0a",
+      "#b91c1c",
+      "#16050A"
+    ],
+    "dialogue": "Aata majhi satakli!",
+    "imageUrl": "",
+    "films": [
+      "RRR",
+      "Singham",
+      "Golmaal",
+      "Golmaal Again",
+      "Simmba",
+      "Gangubai Kathiawadi",
+      "Sooryavanshi",
+      "All the Best"
+    ],
+    "stats": {
+      "mass": 90,
+      "acting": 90,
+      "aura": 90,
+      "meme": 88,
+      "legacy": 90
+    }
+  },
+  {
+    "id": "ranveer_singh",
+    "name": "Ranveer Singh",
+    "title": "Powerhouse",
+    "category": "Hero",
+    "industry": "Bollywood",
+    "wiki": "Ranveer_Singh",
+    "initials": "RS",
+    "accent": "#A78BFA",
+    "gradient": [
+      "#2e1065",
+      "#6d28d9",
+      "#16050A"
+    ],
+    "dialogue": "Apna Time Aayega!",
+    "imageUrl": "",
+    "films": [
+      "Bajirao Mastani",
+      "Padmaavat",
+      "Simmba",
+      "Gully Boy",
+      "83",
+      "Sooryavanshi"
+    ],
+    "stats": {
+      "mass": 90,
+      "acting": 90,
+      "aura": 90,
+      "meme": 88,
+      "legacy": 90
+    }
+  },
+  {
+    "id": "deepika_padukone",
+    "name": "Deepika Padukone",
+    "title": "Queen of Bollywood",
+    "category": "Heroine",
+    "industry": "Bollywood",
+    "wiki": "Deepika_Padukone",
+    "initials": "DP",
+    "accent": "#F472B6",
+    "gradient": [
+      "#500724",
+      "#be185d",
+      "#16050A"
+    ],
+    "dialogue": "Ek chutki sindoor ki keemat...",
+    "imageUrl": "",
+    "films": [
+      "Kalki 2898 AD",
+      "Jawan",
+      "Pathaan",
+      "Om Shanti Om",
+      "Chennai Express",
+      "Yeh Jawaani Hai Deewani",
+      "Fighter",
+      "Bajirao Mastani",
+      "Padmaavat",
+      "83"
+    ],
+    "stats": {
+      "mass": 90,
+      "acting": 90,
+      "aura": 90,
+      "meme": 88,
+      "legacy": 90
+    }
+  },
+  {
+    "id": "alia_bhatt",
+    "name": "Alia Bhatt",
+    "title": "Highway to RRR",
+    "category": "Heroine",
+    "industry": "Bollywood",
+    "wiki": "Alia_Bhatt",
+    "initials": "AB",
+    "accent": "#F9A8D4",
+    "gradient": [
+      "#4a044e",
+      "#a21caf",
+      "#16050A"
+    ],
+    "dialogue": "Gangubai & Brahmāstra icon!",
+    "imageUrl": "",
+    "films": [
+      "RRR",
+      "Brahmāstra",
+      "Ae Dil Hai Mushkil",
+      "Gully Boy",
+      "Gangubai Kathiawadi"
+    ],
+    "stats": {
+      "mass": 90,
+      "acting": 90,
+      "aura": 90,
+      "meme": 88,
+      "legacy": 90
+    }
+  },
+  {
+    "id": "kareena_kapoor",
+    "name": "Kareena Kapoor",
+    "title": "Bebo",
+    "category": "Heroine",
+    "industry": "Bollywood",
+    "wiki": "Kareena_Kapoor",
+    "initials": "KK",
+    "accent": "#F5C542",
+    "gradient": [
+      "#451a03",
+      "#a16207",
+      "#16050A"
+    ],
+    "dialogue": "Main apni favourite hoon!",
+    "imageUrl": "",
+    "films": [
+      "Kabhi Khushi Kabhie Gham",
+      "3 Idiots",
+      "Bajrangi Bhaijaan",
+      "Chup Chup Ke"
+    ],
+    "stats": {
+      "mass": 90,
+      "acting": 90,
+      "aura": 90,
+      "meme": 88,
+      "legacy": 90
+    }
+  },
+  {
+    "id": "katrina_kaif",
+    "name": "Katrina Kaif",
+    "title": "Zoya",
+    "category": "Heroine",
+    "industry": "Bollywood",
+    "wiki": "Katrina_Kaif",
+    "initials": "KT",
+    "accent": "#38BDF8",
+    "gradient": [
+      "#082f49",
+      "#0284c7",
+      "#16050A"
+    ],
+    "dialogue": "Zindagi Na Milegi Dobara to Tiger!",
+    "imageUrl": "",
+    "films": [
+      "Tiger Zinda Hai",
+      "Welcome",
+      "Zindagi Na Milegi Dobara",
+      "Sooryavanshi",
+      "De Dana Dan"
+    ],
+    "stats": {
+      "mass": 90,
+      "acting": 90,
+      "aura": 90,
+      "meme": 88,
+      "legacy": 90
+    }
+  },
+  {
+    "id": "priyanka_chopra",
+    "name": "Priyanka Chopra",
+    "title": "Desi Girl",
+    "category": "Heroine",
+    "industry": "Bollywood",
+    "wiki": "Priyanka_Chopra",
+    "initials": "PC",
+    "accent": "#C084FC",
+    "gradient": [
+      "#3b0764",
+      "#7e22ce",
+      "#16050A"
+    ],
+    "dialogue": "Desi Girl—global cinema star!",
+    "imageUrl": "",
+    "films": [
+      "Don",
+      "Barfi!",
+      "Krrish",
+      "Agneepath",
+      "Bajirao Mastani"
+    ],
+    "stats": {
+      "mass": 90,
+      "acting": 90,
+      "aura": 90,
+      "meme": 88,
+      "legacy": 90
+    }
+  },
+  {
+    "id": "shraddha_kapoor",
+    "name": "Shraddha Kapoor",
+    "title": "Stree Star",
+    "category": "Heroine",
+    "industry": "Bollywood",
+    "wiki": "Shraddha_Kapoor",
+    "initials": "SHK",
+    "accent": "#FB7185",
+    "gradient": [
+      "#4c0519",
+      "#e11d48",
+      "#16050A"
+    ],
+    "dialogue": "O Stree, kal aana!",
+    "imageUrl": "",
+    "films": [
+      "Saaho",
+      "Stree",
+      "Stree 2",
+      "Chhichhore"
+    ],
+    "stats": {
+      "mass": 90,
+      "acting": 90,
+      "aura": 90,
+      "meme": 88,
+      "legacy": 90
+    }
+  },
+  {
+    "id": "amitabh_bachchan",
+    "name": "Amitabh Bachchan",
+    "title": "Shahenshah",
+    "category": "Character",
+    "industry": "Bollywood",
+    "wiki": "Amitabh_Bachchan",
+    "initials": "BIGB",
+    "accent": "#FACC15",
+    "gradient": [
+      "#451a03",
+      "#92400e",
+      "#16050A"
+    ],
+    "dialogue": "Rishte mein toh hum tumhare baap lagte hain!",
+    "imageUrl": "",
+    "films": [
+      "Kalki 2898 AD",
+      "Brahmāstra",
+      "Kabhi Khushi Kabhie Gham",
+      "Bhoothnath"
+    ],
+    "stats": {
+      "mass": 90,
+      "acting": 90,
+      "aura": 90,
+      "meme": 88,
+      "legacy": 90
+    }
+  },
+  {
+    "id": "pankaj_tripathi",
+    "name": "Pankaj Tripathi",
+    "title": "Kaleen Bhaiya",
+    "category": "Character",
+    "industry": "Bollywood",
+    "wiki": "Pankaj_Tripathi",
+    "initials": "PT",
+    "accent": "#2DD4BF",
+    "gradient": [
+      "#042f2e",
+      "#0f766e",
+      "#16050A"
+    ],
+    "dialogue": "Stree to Mirzapur—effortless genius!",
+    "imageUrl": "",
+    "films": [
+      "83",
+      "Stree",
+      "Stree 2",
+      "Ludo"
+    ],
+    "stats": {
+      "mass": 90,
+      "acting": 90,
+      "aura": 90,
+      "meme": 88,
+      "legacy": 90
+    }
+  },
+  {
+    "id": "boman_irani",
+    "name": "Boman Irani",
+    "title": "Virus Legend",
+    "category": "Character",
+    "industry": "Bollywood",
+    "wiki": "Boman_Irani",
+    "initials": "BI",
+    "accent": "#F59E0B",
+    "gradient": [
+      "#422006",
+      "#b45309",
+      "#16050A"
+    ],
+    "dialogue": "Life is a race... Virus in 3 Idiots!",
+    "imageUrl": "",
+    "films": [
+      "Dilwale",
+      "Don",
+      "Dunki",
+      "3 Idiots",
+      "PK",
+      "Munna Bhai M.B.B.S.",
+      "Sanju",
+      "83"
+    ],
+    "stats": {
+      "mass": 90,
+      "acting": 90,
+      "aura": 90,
+      "meme": 88,
+      "legacy": 90
+    }
+  },
+  {
+    "id": "paresh_rawal",
+    "name": "Paresh Rawal",
+    "title": "Babu Bhaiya",
+    "category": "Comedian",
+    "industry": "Bollywood",
+    "wiki": "Paresh_Rawal",
+    "initials": "PRW",
+    "accent": "#F5C542",
+    "gradient": [
+      "#451a03",
+      "#ca8a04",
+      "#16050A"
+    ],
+    "dialogue": "Utha le re baba!",
+    "imageUrl": "",
+    "films": [
+      "Tiger Zinda Hai",
+      "Ready",
+      "Hera Pheri",
+      "Phir Hera Pheri",
+      "Bhool Bhulaiyaa",
+      "Welcome",
+      "Chup Chup Ke",
+      "Golmaal",
+      "Sanju",
+      "Hungama",
+      "De Dana Dan"
+    ],
+    "stats": {
+      "mass": 90,
+      "acting": 90,
+      "aura": 90,
+      "meme": 88,
+      "legacy": 90
+    }
+  },
+  {
+    "id": "rajpal_yadav",
+    "name": "Rajpal Yadav",
+    "title": "Chhota Pandit",
+    "category": "Comedian",
+    "industry": "Bollywood",
+    "wiki": "Rajpal_Yadav",
+    "initials": "RY",
+    "accent": "#FB923C",
+    "gradient": [
+      "#431407",
+      "#c2410c",
+      "#16050A"
+    ],
+    "dialogue": "Paani! Bhool Bhulaiyaa & Hungama legend!",
+    "imageUrl": "",
+    "films": [
+      "Phir Hera Pheri",
+      "Bhool Bhulaiyaa",
+      "Chup Chup Ke",
+      "Ludo",
+      "Hungama",
+      "De Dana Dan",
+      "Bhoothnath"
+    ],
+    "stats": {
+      "mass": 90,
+      "acting": 90,
+      "aura": 90,
+      "meme": 88,
+      "legacy": 90
+    }
+  },
+  {
+    "id": "johnny_lever",
+    "name": "Johnny Lever",
+    "title": "Comedy King",
+    "category": "Comedian",
+    "industry": "Bollywood",
+    "wiki": "Johny_Lever",
+    "initials": "JL",
+    "accent": "#34D399",
+    "gradient": [
+      "#064e3b",
+      "#059669",
+      "#16050A"
+    ],
+    "dialogue": "Abhi maza aayega na bhidu!",
+    "imageUrl": "",
+    "films": [
+      "Dilwale",
+      "Kabhi Khushi Kabhie Gham",
+      "Phir Hera Pheri",
+      "Golmaal Again",
+      "All the Best",
+      "De Dana Dan"
+    ],
+    "stats": {
+      "mass": 90,
+      "acting": 90,
+      "aura": 90,
+      "meme": 88,
+      "legacy": 90
+    }
+  },
+  {
+    "id": "sanjay_mishra",
+    "name": "Sanjay Mishra",
+    "title": "Dhondu Chill",
+    "category": "Comedian",
+    "industry": "Bollywood",
+    "wiki": "Sanjay_Mishra_(actor)",
+    "initials": "SM",
+    "accent": "#38BDF8",
+    "gradient": [
+      "#082f49",
+      "#0284c7",
+      "#16050A"
+    ],
+    "dialogue": "Dhondu, just chill!",
+    "imageUrl": "",
+    "films": [
+      "Dilwale",
+      "Golmaal",
+      "Golmaal Again",
+      "Dhamaal",
+      "Hungama",
+      "All the Best"
+    ],
+    "stats": {
+      "mass": 90,
+      "acting": 90,
+      "aura": 90,
+      "meme": 88,
+      "legacy": 90
+    }
+  },
+  {
+    "id": "arshad_warsi",
+    "name": "Arshad Warsi",
+    "title": "Circuit",
+    "category": "Comedian",
+    "industry": "Bollywood",
+    "wiki": "Arshad_Warsi",
+    "initials": "AW",
+    "accent": "#A78BFA",
+    "gradient": [
+      "#2e1065",
+      "#7c3aed",
+      "#16050A"
+    ],
+    "dialogue": "Bhai ne bola karne ka, toh karne ka!",
+    "imageUrl": "",
+    "films": [
+      "Golmaal",
+      "Golmaal Again",
+      "Dhamaal",
+      "Munna Bhai M.B.B.S."
+    ],
+    "stats": {
+      "mass": 90,
+      "acting": 90,
+      "aura": 90,
+      "meme": 88,
+      "legacy": 90
+    }
+  },
+  {
+    "id": "rajkumar_hirani",
+    "name": "Rajkumar Hirani",
+    "title": "Blockbuster Storyteller",
+    "category": "Director",
+    "industry": "Bollywood",
+    "wiki": "Rajkumar_Hirani",
+    "initials": "RH",
+    "accent": "#FACC15",
+    "gradient": [
+      "#422006",
+      "#a16207",
+      "#16050A"
+    ],
+    "dialogue": "3 Idiots, PK, Munna Bhai—100% hit rate!",
+    "imageUrl": "",
+    "films": [
+      "Dunki",
+      "3 Idiots",
+      "PK",
+      "Munna Bhai M.B.B.S.",
+      "Sanju"
+    ],
+    "stats": {
+      "mass": 90,
+      "acting": 90,
+      "aura": 90,
+      "meme": 88,
+      "legacy": 90
+    }
+  },
+  {
+    "id": "rohit_shetty",
+    "name": "Rohit Shetty",
+    "title": "Cop Universe Boss",
+    "category": "Director",
+    "industry": "Bollywood",
+    "wiki": "Rohit_Shetty",
+    "initials": "RHS",
+    "accent": "#EF4444",
+    "gradient": [
+      "#450a0a",
+      "#b91c1c",
+      "#16050A"
+    ],
+    "dialogue": "Flying cars & Golmaal madness!",
+    "imageUrl": "",
+    "films": [
+      "Singham",
+      "Chennai Express",
+      "Dilwale",
+      "Golmaal",
+      "Golmaal Again",
+      "Simmba",
+      "Sooryavanshi",
+      "All the Best"
+    ],
+    "stats": {
+      "mass": 90,
+      "acting": 90,
+      "aura": 90,
+      "meme": 88,
+      "legacy": 90
+    }
+  },
+  {
+    "id": "sanjay_leela_bhansali",
+    "name": "Sanjay Leela Bhansali",
+    "title": "Grand Auteur",
+    "category": "Director",
+    "industry": "Bollywood",
+    "wiki": "Sanjay_Leela_Bhansali",
+    "initials": "SLB",
+    "accent": "#F472B6",
+    "gradient": [
+      "#500724",
+      "#9d174d",
+      "#16050A"
+    ],
+    "dialogue": "Padmaavat, Devdas & Bajirao Mastani grandeur!",
+    "imageUrl": "",
+    "films": [
+      "Bajirao Mastani",
+      "Padmaavat",
+      "Gangubai Kathiawadi"
+    ],
+    "stats": {
+      "mass": 90,
+      "acting": 90,
+      "aura": 90,
+      "meme": 88,
+      "legacy": 90
+    }
+  },
+  {
+    "id": "pritam",
+    "name": "Pritam",
+    "title": "Chartbuster Machine",
+    "category": "Music",
+    "industry": "Bollywood",
+    "wiki": "Pritam",
+    "initials": "PRM",
+    "accent": "#38BDF8",
+    "gradient": [
+      "#082f49",
+      "#0369a1",
+      "#16050A"
+    ],
+    "dialogue": "YJHD, Brahmāstra, Dangal & Bhool Bhulaiyaa!",
+    "imageUrl": "",
+    "films": [
+      "Brahmāstra",
+      "Dilwale",
+      "Dunki",
+      "Dangal",
+      "Bajrangi Bhaijaan",
+      "Bhool Bhulaiyaa",
+      "Yeh Jawaani Hai Deewani",
+      "Barfi!",
+      "Ae Dil Hai Mushkil",
+      "83",
+      "Chhichhore",
+      "Ludo",
+      "All the Best",
+      "De Dana Dan"
+    ],
+    "stats": {
+      "mass": 90,
+      "acting": 90,
+      "aura": 90,
+      "meme": 88,
+      "legacy": 90
+    }
+  },
+  {
+    "id": "vishal_shekhar",
+    "name": "Vishal-Shekhar",
+    "title": "Hit Duo",
+    "category": "Music",
+    "industry": "Bollywood",
+    "wiki": "Vishal%E2%80%93Shekhar",
+    "initials": "VS",
+    "accent": "#FB923C",
+    "gradient": [
+      "#431407",
+      "#c2410c",
+      "#16050A"
+    ],
+    "dialogue": "Om Shanti Om, Pathaan, War & Chennai Express!",
+    "imageUrl": "",
+    "films": [
+      "Pathaan",
+      "Om Shanti Om",
+      "Chennai Express",
+      "Tiger Zinda Hai",
+      "Golmaal",
+      "War",
+      "Fighter",
+      "Bhoothnath"
+    ],
+    "stats": {
+      "mass": 90,
+      "acting": 90,
+      "aura": 90,
+      "meme": 88,
+      "legacy": 90
+    }
+  },
+  {
+    "id": "shankar_ehsaan_loy",
+    "name": "Shankar-Ehsaan-Loy",
+    "title": "Musical Trio",
+    "category": "Music",
+    "industry": "Bollywood",
+    "wiki": "Shankar%E2%80%93Ehsaan%E2%80%93Loy",
+    "initials": "SEL",
+    "accent": "#34D399",
+    "gradient": [
+      "#064e3b",
+      "#047857",
+      "#16050A"
+    ],
+    "dialogue": "ZNMD, Dil Chahta Hai & Kal Ho Naa Ho!",
+    "imageUrl": "",
+    "films": [
+      "Don",
+      "Zindagi Na Milegi Dobara",
+      "Dil Chahta Hai",
+      "Kal Ho Naa Ho"
+    ],
+    "stats": {
+      "mass": 90,
+      "acting": 90,
+      "aura": 90,
+      "meme": 88,
+      "legacy": 90
+    }
+  }
+]
